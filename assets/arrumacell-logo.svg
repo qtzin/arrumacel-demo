@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" role="img" aria-label="Logo ArrumaCell">
+  <defs>
+    <radialGradient id="logoGreen" cx="50%" cy="36%" r="62%">
+      <stop offset="0" stop-color="#22d731"/>
+      <stop offset=".58" stop-color="#06851e"/>
+      <stop offset="1" stop-color="#006112"/>
+    </radialGradient>
+    <linearGradient id="cellText" x1="0" x2="1">
+      <stop offset="0" stop-color="#adff38"/>
+      <stop offset="1" stop-color="#5fe321"/>
+    </linearGradient>
+    <filter id="drop" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#000000" flood-opacity=".22"/>
+    </filter>
+  </defs>
+  <path d="M67 562 127 427C88 383 67 328 67 270 67 128 190 41 335 41c146 0 265 87 265 229S481 499 335 499c-48 0-95-10-136-29L67 562Z" fill="#fff" filter="url(#drop)"/>
+  <path d="M113 499 157 399c-37-34-58-78-58-129 0-118 105-190 236-190s237 72 237 190-106 190-237 190c-45 0-86-8-123-24l-99 63Z" fill="url(#logoGreen)"/>
+  <g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M227 310c60 40 184 25 261-66" stroke-width="18"/>
+    <path d="M197 275c11 53 91 81 180 67" stroke-width="10"/>
+    <rect x="255" y="119" width="142" height="218" rx="22" transform="rotate(9 326 228)" stroke-width="12"/>
+    <path d="M307 129h42" stroke-width="8"/>
+    <path d="M304 329h35" stroke-width="8"/>
+    <path d="m312 245 88-88" stroke-width="26"/>
+    <path d="M379 151a45 45 0 0 0 58 59" stroke-width="24"/>
+  </g>
+  <g font-family="Arial Black, Arial, sans-serif" font-style="italic" font-weight="900">
+    <text x="149" y="402" font-size="66" fill="#fff">Arruma</text>
+    <text x="393" y="402" font-size="66" fill="url(#cellText)">Cell</text>
+  </g>
+  <g fill="none" stroke="#8cff27" stroke-linecap="round" stroke-width="7">
+    <path d="M174 433h112"/>
+    <path d="M365 433h112"/>
+  </g>
+  <g transform="translate(316 432)">
+    <circle r="17" fill="#8cff27"/>
+    <g stroke="#0b7416" stroke-width="5">
+      <path d="M0-28v13M0 15v13M-28 0h13M15 0h13M-20-20l9 9M11 11l9 9M20-20l-9 9M-11 11l-9 9"/>
+    </g>
+  </g>
+</svg>

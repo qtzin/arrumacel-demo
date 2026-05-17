@@ -1,0 +1,558 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="ArrumaCell: assistência técnica premium para celulares, computadores e seminovos revisados em São José dos Campos."
+    />
+    <meta name="theme-color" content="#050806" />
+    <title>ArrumaCell | Assistência técnica premium</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="assets/hero-arrumacell.png" as="image" />
+    <link rel="preload" href="assets/arrumacell-logo.svg" as="image" />
+    <link rel="preload" href="assets/arrumacell-fachada-real.png" as="image" />
+    <link rel="stylesheet" href="styles.css" />
+    <script>
+      const savedTheme = localStorage.getItem("arrumacell-theme");
+      if (savedTheme) document.documentElement.dataset.theme = savedTheme;
+    </script>
+  </head>
+  <body>
+    <div class="loader" id="loader" aria-hidden="true">
+      <div class="loader-core">
+        <img class="loader-logo" src="assets/arrumacell-logo.svg" alt="" />
+        <strong>ARRUMACELL</strong>
+        <span></span>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#inicio" aria-label="ArrumaCell início">
+          <img class="brand-logo" src="assets/arrumacell-logo.svg" alt="ArrumaCell" />
+          <span class="brand-name">Arruma<span>Cell</span></span>
+        </a>
+
+        <nav class="main-nav" id="mainNav" aria-label="Menu principal">
+          <a href="#inicio">Início</a>
+          <a href="#loja">Loja</a>
+          <a href="#servicos">Serviços</a>
+          <a href="#seminovos">Seminovos</a>
+          <a href="#assistencia">Assistência</a>
+          <a href="#avaliacoes">Avaliações</a>
+          <a href="#contato">Contato</a>
+        </nav>
+
+        <div class="header-actions">
+          <button class="theme-toggle" id="themeToggle" type="button" aria-label="Alternar tema">
+            <span class="theme-icon" aria-hidden="true">🌙</span>
+            <span class="theme-label">Tema escuro</span>
+          </button>
+          <a class="btn btn-ghost btn-small" href="https://wa.me/5512988841297?text=Ol%C3%A1%2C%20quero%20falar%20com%20a%20ArrumaCell" target="_blank" rel="noreferrer">
+            <span aria-hidden="true">✆</span>
+            WhatsApp
+          </a>
+          <a class="btn btn-primary btn-small" href="#assistencia">Orçamento grátis</a>
+        </div>
+
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <img class="hero-bg" src="assets/hero-arrumacell.png" alt="" />
+        <div class="hero-overlay"></div>
+        <div class="particles" id="particles" aria-hidden="true"></div>
+
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <div class="hero-logo-lockup">
+              <img src="assets/arrumacell-logo.svg" alt="Logo ArrumaCell" />
+              <span>Identidade oficial ArrumaCell</span>
+            </div>
+            <span class="eyebrow">Loja física e assistência técnica em SJC</span>
+            <h1>Seu aparelho volta funcionando como novo.</h1>
+            <p>
+              Conserto de celulares, notebooks e seminovos revisados com atendimento presencial,
+              diagnóstico claro e garantia nos serviços.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#assistencia">
+                <span aria-hidden="true">↗</span>
+                Fazer orçamento
+              </a>
+              <a class="btn btn-ghost" href="https://wa.me/5512988841297?text=Ol%C3%A1%2C%20quero%20um%20or%C3%A7amento%20na%20ArrumaCell" target="_blank" rel="noreferrer">
+                <span aria-hidden="true">✆</span>
+                Chamar no WhatsApp
+              </a>
+            </div>
+
+            <div class="trust-strip" aria-label="Diferenciais da ArrumaCell">
+              <div>
+                <strong>4,9⭐</strong>
+                <span>no Google</span>
+              </div>
+              <div>
+                <strong>+63</strong>
+                <span>avaliações</span>
+              </div>
+              <div>
+                <strong>Garantia</strong>
+                <span>nos reparos</span>
+              </div>
+              <div>
+                <strong>Rápido</strong>
+                <span>atendimento direto</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-panel reveal" aria-label="Destaques técnicos">
+            <div class="brand-login-visual">
+              <img src="assets/arrumacell-logo.svg" alt="Logo ArrumaCell" />
+              <div>
+                <small>Canal premium</small>
+                <strong>Atendimento protegido pela marca</strong>
+              </div>
+            </div>
+            <div class="scan-card">
+              <span class="scan-line"></span>
+              <div>
+                <small>Status premium</small>
+                <strong>Performance restaurada</strong>
+              </div>
+              <span class="signal-dot"></span>
+            </div>
+            <div class="spec-grid">
+              <span>Peças revisadas</span>
+              <span>Teste final</span>
+              <span>Backup orientado</span>
+              <span>Garantia real</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section store-section" id="loja">
+        <div class="container store-grid">
+          <div class="store-copy reveal">
+            <span class="eyebrow">Loja física</span>
+            <h2>Nossa loja física em São José dos Campos</h2>
+            <p>
+              Atendimento especializado com estrutura real para oferecer rapidez, qualidade e confiança.
+              Você fala com a equipe, acompanha o diagnóstico e retira seu aparelho direto no balcão da ArrumaCell.
+            </p>
+
+            <div class="store-badges" aria-label="Credenciais da loja física">
+              <span>Loja física</span>
+              <span>Atendimento presencial</span>
+              <span>Suporte técnico especializado</span>
+              <span>Garantia nos serviços</span>
+            </div>
+          </div>
+
+          <figure class="store-photo-card reveal">
+            <div class="store-photo-frame">
+              <img src="assets/arrumacell-fachada-real.png" alt="Fachada real da loja ArrumaCell em São José dos Campos" />
+            </div>
+            <figcaption>
+              <strong>ArrumaCell - Av. Eduardo Lourenço, 55</strong>
+              <span>Assistência técnica com porta aberta, atendimento local e estrutura real.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section advantages" id="diferenciais">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="eyebrow">Diferenciais</span>
+            <h2>O cuidado de uma assistência de confiança, com processo simples para o cliente.</h2>
+            <p>Você recebe orientação antes do serviço, acompanhamento claro e uma entrega feita para durar.</p>
+          </div>
+
+          <div class="advantage-grid">
+            <article class="advantage-card reveal">
+              <span>01</span>
+              <h3>Atendimento rápido</h3>
+              <p>Triagem objetiva para você entender o problema e decidir com segurança.</p>
+            </article>
+            <article class="advantage-card reveal">
+              <span>02</span>
+              <h3>Garantia nos reparos</h3>
+              <p>Serviços entregues com teste final e garantia informada de forma transparente.</p>
+            </article>
+            <article class="advantage-card reveal">
+              <span>03</span>
+              <h3>Peças de qualidade</h3>
+              <p>Instalação cuidadosa, acabamento limpo e componentes selecionados para cada aparelho.</p>
+            </article>
+            <article class="advantage-card reveal">
+              <span>04</span>
+              <h3>Técnicos especializados</h3>
+              <p>Equipe preparada para celulares, notebooks, conectores, tela, bateria e placa.</p>
+            </article>
+            <article class="advantage-card reveal">
+              <span>05</span>
+              <h3>Seminovos revisados</h3>
+              <p>Aparelhos testados antes da venda, com retirada na loja e suporte pós-compra.</p>
+            </article>
+            <article class="advantage-card reveal">
+              <span>06</span>
+              <h3>Orçamento grátis</h3>
+              <p>Você chama no WhatsApp, explica o caso e recebe o caminho mais indicado.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section services" id="servicos">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="eyebrow">Serviços</span>
+            <h2>Serviços para resolver sem enrolação.</h2>
+            <p>Da tela quebrada ao notebook lento, a ArrumaCell combina atendimento próximo com padrão técnico profissional.</p>
+          </div>
+
+          <div class="service-grid">
+            <article class="service-card reveal">
+              <span class="service-icon">⚡</span>
+              <h3>Troca de tela na hora</h3>
+              <p>Troca com teste de toque, brilho, sensores e acabamento antes da entrega.</p>
+            </article>
+            <article class="service-card reveal">
+              <span class="service-icon">🔋</span>
+              <h3>Bateria nova com garantia</h3>
+              <p>Seu celular volta a segurar carga com instalação cuidadosa e garantia.</p>
+            </article>
+            <article class="service-card reveal">
+              <span class="service-icon">🛠</span>
+              <h3>Reparos rápidos e confiáveis</h3>
+              <p>Conector, câmera, áudio, botão e placa com explicação simples do que será feito.</p>
+            </article>
+            <article class="service-card reveal">
+              <span class="service-icon">🔓</span>
+              <h3>Desbloqueios em geral</h3>
+              <p>Suporte responsável para configurações, acesso e ajustes do aparelho.</p>
+            </article>
+            <article class="service-card reveal">
+              <span class="service-icon">💻</span>
+              <h3>Computadores</h3>
+              <p>Formatação, otimização, limpeza e reparos para trabalho, estudo e uso diário.</p>
+            </article>
+            <article class="service-card reveal">
+              <span class="service-icon">📱</span>
+              <h3>Seminovos revisados</h3>
+              <p>Aparelhos selecionados, testados e prontos para sair da loja com você.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section showroom" id="seminovos">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="eyebrow">Seminovos e promoções</span>
+            <h2>Seminovos revisados para comprar com confiança.</h2>
+            <p>Opções com parcelamento, garantia, pronta entrega e atendimento direto pelo WhatsApp da loja.</p>
+          </div>
+
+          <div class="product-grid">
+            <article class="product-card reveal">
+              <div class="product-media">
+                <img src="assets/product-iphone-11-pro-max-photo.png" alt="iPhone 11 Pro Max seminovo revisado em foto premium" />
+                <span class="product-badge">Oferta</span>
+                <span class="stock-badge">Estoque limitado</span>
+              </div>
+              <div class="product-info">
+                <div class="product-topline">
+                  <span>Seminovo revisado</span>
+                  <span>Garantia</span>
+                </div>
+                <h3>iPhone 11 Pro Max</h3>
+                <p>Até 10x de R$ 279</p>
+                <strong>R$ 2.499 à vista</strong>
+                <div class="sale-meta">
+                  <span>Cartão</span>
+                  <span>Pix</span>
+                  <span>Retirada na loja</span>
+                </div>
+                <a class="btn btn-primary btn-full" href="https://wa.me/5512988841297?text=Ol%C3%A1%2C%20tenho%20interesse%20no%20iPhone%2011%20Pro%20Max%20seminovo" target="_blank" rel="noreferrer">Comprar no WhatsApp</a>
+              </div>
+            </article>
+
+            <article class="product-card reveal">
+              <div class="product-media">
+                <img src="assets/product-iphone-12-photo.png" alt="iPhone 12 seminovo revisado em foto premium" />
+                <span class="product-badge">Garantia</span>
+                <span class="stock-badge">Pronta entrega</span>
+              </div>
+              <div class="product-info">
+                <div class="product-topline">
+                  <span>Loja ArrumaCell</span>
+                  <span>Revisado</span>
+                </div>
+                <h3>iPhone 12</h3>
+                <p>Até 10x de R$ 319</p>
+                <strong>R$ 2.899 à vista</strong>
+                <div class="sale-meta">
+                  <span>Cartão</span>
+                  <span>Pix</span>
+                  <span>Retirada na loja</span>
+                </div>
+                <a class="btn btn-primary btn-full" href="https://wa.me/5512988841297?text=Ol%C3%A1%2C%20tenho%20interesse%20no%20iPhone%2012%20seminovo" target="_blank" rel="noreferrer">Comprar no WhatsApp</a>
+              </div>
+            </article>
+
+            <article class="product-card reveal">
+              <div class="product-media">
+                <img src="assets/product-iphone-13-photo.png" alt="iPhone 13 seminovo revisado em foto premium" />
+                <span class="product-badge">Oferta</span>
+                <span class="stock-badge">Estoque limitado</span>
+              </div>
+              <div class="product-info">
+                <div class="product-topline">
+                  <span>Excelente estado</span>
+                  <span>Garantia</span>
+                </div>
+                <h3>iPhone 13</h3>
+                <p>Até 10x de R$ 369</p>
+                <strong>R$ 3.299 à vista</strong>
+                <div class="sale-meta">
+                  <span>Cartão</span>
+                  <span>Pix</span>
+                  <span>Retirada na loja</span>
+                </div>
+                <a class="btn btn-primary btn-full" href="https://wa.me/5512988841297?text=Ol%C3%A1%2C%20tenho%20interesse%20no%20iPhone%2013%20seminovo" target="_blank" rel="noreferrer">Comprar no WhatsApp</a>
+              </div>
+            </article>
+
+            <article class="product-card reveal">
+              <div class="product-media">
+                <img src="assets/product-iphone-14-photo.png" alt="iPhone 14 seminovo revisado em foto premium" />
+                <span class="product-badge">Premium</span>
+                <span class="stock-badge">Mais procurado</span>
+              </div>
+              <div class="product-info">
+                <div class="product-topline">
+                  <span>Seminovo premium</span>
+                  <span>Garantia</span>
+                </div>
+                <h3>iPhone 14</h3>
+                <p>Até 10x de R$ 429</p>
+                <strong>R$ 3.799 à vista</strong>
+                <div class="sale-meta">
+                  <span>Cartão</span>
+                  <span>Pix</span>
+                  <span>Retirada na loja</span>
+                </div>
+                <a class="btn btn-primary btn-full" href="https://wa.me/5512988841297?text=Ol%C3%A1%2C%20tenho%20interesse%20no%20iPhone%2014%20seminovo" target="_blank" rel="noreferrer">Comprar no WhatsApp</a>
+              </div>
+            </article>
+
+            <article class="product-card reveal">
+              <div class="product-media">
+                <img src="assets/product-iphone-15-pro-photo.png" alt="iPhone 15 Pro seminovo premium em foto de loja" />
+                <span class="product-badge">Lançamento</span>
+                <span class="stock-badge">Estoque limitado</span>
+              </div>
+              <div class="product-info">
+                <div class="product-topline">
+                  <span>Premium atual</span>
+                  <span>Garantia</span>
+                </div>
+                <h3>iPhone 15 Pro</h3>
+                <p>Até 10x de R$ 729</p>
+                <strong>R$ 6.699 à vista</strong>
+                <div class="sale-meta">
+                  <span>Cartão</span>
+                  <span>Pix</span>
+                  <span>Retirada na loja</span>
+                </div>
+                <a class="btn btn-primary btn-full" href="https://wa.me/5512988841297?text=Ol%C3%A1%2C%20tenho%20interesse%20no%20iPhone%2015%20Pro%20seminovo" target="_blank" rel="noreferrer">Comprar no WhatsApp</a>
+              </div>
+            </article>
+
+            <article class="product-card reveal">
+              <div class="product-media">
+                <img src="assets/product-samsung-s23-photo.png" alt="Samsung Galaxy S23 seminovo revisado em foto premium" />
+                <span class="product-badge">Oferta</span>
+                <span class="stock-badge">Garantia loja</span>
+              </div>
+              <div class="product-info">
+                <div class="product-topline">
+                  <span>Android premium</span>
+                  <span>Revisado</span>
+                </div>
+                <h3>Samsung Galaxy S23</h3>
+                <p>Até 10x de R$ 389</p>
+                <strong>R$ 3.499 à vista</strong>
+                <div class="sale-meta">
+                  <span>Cartão</span>
+                  <span>Pix</span>
+                  <span>Retirada na loja</span>
+                </div>
+                <a class="btn btn-primary btn-full" href="https://wa.me/5512988841297?text=Ol%C3%A1%2C%20tenho%20interesse%20no%20Samsung%20Galaxy%20S23%20seminovo" target="_blank" rel="noreferrer">Comprar no WhatsApp</a>
+              </div>
+            </article>
+
+            <article class="product-card reveal">
+              <div class="product-media">
+                <img src="assets/product-redmi-note-photo.png" alt="Redmi Note seminovo revisado em foto premium" />
+                <span class="product-badge">Oferta</span>
+                <span class="stock-badge">Últimas unidades</span>
+              </div>
+              <div class="product-info">
+                <div class="product-topline">
+                  <span>Custo-benefício</span>
+                  <span>Garantia</span>
+                </div>
+                <h3>Redmi Note</h3>
+                <p>Até 10x de R$ 99</p>
+                <strong>R$ 899 à vista</strong>
+                <div class="sale-meta">
+                  <span>Cartão</span>
+                  <span>Pix</span>
+                  <span>Retirada na loja</span>
+                </div>
+                <a class="btn btn-primary btn-full" href="https://wa.me/5512988841297?text=Ol%C3%A1%2C%20tenho%20interesse%20no%20Redmi%20Note%20seminovo" target="_blank" rel="noreferrer">Comprar no WhatsApp</a>
+              </div>
+            </article>
+          </div>
+          <p class="stock-note reveal">Valores demonstrativos para composição da vitrine. Consulte estoque e condições atuais pelo WhatsApp.</p>
+        </div>
+      </section>
+
+      <section class="section assistance" id="assistencia">
+        <div class="container assistance-grid">
+          <div class="section-heading reveal">
+            <span class="eyebrow">Acompanhamento</span>
+            <h2>Status de reparo com visual tecnológico.</h2>
+            <p>Digite um código de atendimento e veja o fluxo de manutenção simulado em tempo real.</p>
+          </div>
+
+          <div class="status-console reveal">
+            <form class="status-form" id="statusForm">
+              <label for="repairCode">Digite seu código de atendimento</label>
+              <div class="status-input-row">
+                <input id="repairCode" name="repairCode" type="text" placeholder="Ex: AC-1297" autocomplete="off" />
+                <button class="btn btn-primary" type="submit">Consultar</button>
+              </div>
+            </form>
+
+            <div class="status-screen" aria-live="polite">
+              <div class="status-copy">
+                <span>Código</span>
+                <strong id="statusCode">AC-0000</strong>
+                <p id="statusMessage">Aguardando consulta para exibir o andamento.</p>
+              </div>
+
+              <ol class="repair-steps" id="repairSteps">
+                <li class="is-active">
+                  <span></span>
+                  Em análise
+                </li>
+                <li>
+                  <span></span>
+                  Aguardando peça
+                </li>
+                <li>
+                  <span></span>
+                  Em manutenção
+                </li>
+                <li>
+                  <span></span>
+                  Pronto para retirada
+                </li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reviews" id="avaliacoes">
+        <div class="container reviews-grid">
+          <div class="rating-card reveal">
+            <span class="eyebrow">Google</span>
+            <strong>4,9</strong>
+            <p>⭐ 63 avaliações</p>
+            <a class="btn btn-ghost" href="https://www.google.com/search?q=ArrumaCell+Campos+de+S%C3%A3o+Jos%C3%A9" target="_blank" rel="noreferrer">Ver no Google</a>
+          </div>
+
+          <div class="review-list">
+            <article class="review-card reveal">
+              <p>“Ótimo atendimento, serviço agilizado, produtos de excelente qualidade.”</p>
+              <strong>— Lorena Sampaio</strong>
+            </article>
+            <article class="review-card reveal">
+              <p>“Loja top muitos acessórios”</p>
+              <strong>— Giovanna Rafaely</strong>
+            </article>
+            <article class="review-card reveal">
+              <p>“A troca de tela ficou show!”</p>
+              <strong>— Mônica Nascimento</strong>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact" id="contato">
+        <div class="container contact-grid">
+          <div class="contact-copy reveal">
+            <span class="eyebrow">Localização</span>
+            <h2>Atendimento perto de você em São José dos Campos.</h2>
+
+            <div class="contact-list">
+              <p><strong>📍</strong> Av. Eduardo Lourenço, 55 - Campos de São José, São José dos Campos - SP</p>
+              <p><strong>📞</strong> (12) 98884-1297</p>
+              <p><strong>Horário</strong> Segunda a sábado — 09:00 às 18:00</p>
+            </div>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&query=Av.%20Eduardo%20Louren%C3%A7o%2C%2055%20-%20Campos%20de%20S%C3%A3o%20Jos%C3%A9%2C%20S%C3%A3o%20Jos%C3%A9%20dos%20Campos%20-%20SP" target="_blank" rel="noreferrer">Rotas</a>
+              <a class="btn btn-ghost" href="https://wa.me/5512988841297?text=Ol%C3%A1%2C%20quero%20ir%20at%C3%A9%20a%20ArrumaCell" target="_blank" rel="noreferrer">WhatsApp</a>
+            </div>
+          </div>
+
+          <div class="map-card reveal" aria-label="Mapa visual da localização da ArrumaCell">
+            <div class="map-grid"></div>
+            <div class="map-route route-a"></div>
+            <div class="map-route route-b"></div>
+            <div class="map-pin">
+              <img src="assets/favicon.svg" alt="" />
+            </div>
+            <div class="map-label">
+              <img src="assets/arrumacell-logo.svg" alt="ArrumaCell" />
+              <span>Av. Eduardo Lourenço, 55</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="mobile-dock" aria-label="Ações rápidas">
+      <a href="#assistencia">Orçamento</a>
+      <a href="https://wa.me/5512988841297?text=Ol%C3%A1%2C%20quero%20falar%20com%20a%20ArrumaCell" target="_blank" rel="noreferrer">WhatsApp</a>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a class="brand" href="#inicio" aria-label="ArrumaCell início">
+          <img class="brand-logo footer-logo" src="assets/arrumacell-logo.svg" alt="ArrumaCell" />
+          <span class="brand-name">Arruma<span>Cell</span></span>
+        </a>
+        <p>Assistência técnica premium, seminovos revisados e atendimento rápido.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
